@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.faasss/quote-follow-up",
+  "description": "Plan Day 2, Day 5 and Day 9 follow-ups for sent quotes, with copy-ready messages.",
+  "version": "0.1.0",
+  "repository": { "url": "https://github.com/faasss/quote-follow-up-mcp", "source": "github" },
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/faasss/quote-follow-up-mcp:0.1.0",
+      "transport": { "type": "stdio" }
+    }
+  ]
+}
