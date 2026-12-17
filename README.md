@@ -39,3 +39,8 @@ docker run -i quote-follow-up-mcp
 ## License
 
 MIT
+
+## Glama
+
+[![faasss/quote-follow-up-mcp MCP server](https://glama.ai/mcp/servers/faasss/quote-follow-up-mcp/badges/score.svg)](https://glama.ai/mcp/servers/faasss/quote-follow-up-mcp)
+
